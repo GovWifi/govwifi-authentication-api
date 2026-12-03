@@ -6,10 +6,6 @@ services:
       MYSQL_DATABASE: govwifi_test
     expose:
       - "3306"
-    healthcheck:
-      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-uroot", "-proot"]
-      timeout: 5s
-      retries: 10
 
   app:
     build: .
@@ -19,8 +15,7 @@ services:
       DB_USER: root
       DB_HOSTNAME: db
       RACK_ENV: development
+    links:
+      - db
     expose:
       - "8080"
-    depends_on:
-      db:
-        condition: service_healthy

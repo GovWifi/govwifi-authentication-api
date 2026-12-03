@@ -1,5 +1,5 @@
 require "sequel"
-require "semantic_logger"
+require "sensible_logging"
 require "sinatra/base"
 require "sinatra/json"
 require "logger"
