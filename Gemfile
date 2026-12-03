@@ -4,7 +4,7 @@ ruby File.read(".ruby-version").chomp
 gem "mysql2"
 gem "puma"
 gem "require_all"
-gem "sensible_logging"
+gem "semantic_logger"
 gem "sentry-ruby"
 gem "sequel"
 gem "sinatra"
